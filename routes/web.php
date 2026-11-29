@@ -3,8 +3,8 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\NilaiAkademikController;
 
-Route::get('/', function () {
-    return view('welcome');
+Route::get('/profil', function () {
+    return "Halaman Profil Mahasiswa";
 });
 
 Route::prefix('uji-nilai')->group(function () {
